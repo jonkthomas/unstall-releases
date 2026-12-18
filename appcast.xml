@@ -3,6 +3,21 @@
     <channel>
         <title>Unstall</title>
         <item>
+            <title>0.10.18</title>
+            <pubDate>Fri, 18 Dec 2026 09:23:28 -0500</pubDate>
+            <link>https://jonkthomas.github.io/unstall-releases/</link>
+            <sparkle:version>20261218142006</sparkle:version>
+            <sparkle:shortVersionString>0.10.18</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[# Unstall 0.10.18
+
+- Turning on God mode now has to be done on the Mac. Your iPhone can still say no.
+]]></description>
+            <enclosure url="https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.18/Unstall.zip" length="19640295" type="application/octet-stream" sparkle:edSignature="tS6Iw25oATC0mxbu1yhtW+quFYGFeDLipPSm451+mHYibMvuJwBH39jQOLrxIx9B48nSzPGzKQCeMAi62kH9Dg=="/>
+        </item>
+    
+<item>
             <title>0.10.17</title>
             <pubDate>Mon, 23 Nov 2026 08:41:06 -0500</pubDate>
             <link>https://jonkthomas.github.io/unstall-releases/</link>
@@ -17,7 +32,6 @@
 ]]></description>
             <enclosure url="https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.17/Unstall.zip" length="19638167" type="application/octet-stream" sparkle:edSignature="yuxhpNuyJPEyMIzTiz4+X875aWM3MskEH8vksHSwyHeNdnZoJMxuqxAZabkS2qrkWiqX1qRjbp3QxiLywDKkDA=="/>
         </item>
-    
 <item>
             <title>0.10.16</title>
             <pubDate>Sun, 22 Nov 2026 16:21:10 -0500</pubDate>
