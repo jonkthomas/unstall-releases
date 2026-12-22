@@ -1,18 +1,18 @@
 {
-  "version": "0.10.18",
-  "build": "20261218142006",
-  "sourceCommit": "a8228606908544d32380f7a3f5d969ec9b88d300",
-  "sourceTag": "v0.10.18",
-  "sha256": "153b1566f06d8d3300eb793644ec9e547c70d8648af24d9b4840aeb33e9cdb1d",
+  "version": "0.10.19",
+  "build": "20261222032607",
+  "sourceCommit": "bc510203d70cdc7fc867d22b477988ff6f027b0f",
+  "sourceTag": "v0.10.19",
+  "sha256": "73565eabf1a8723788ad9659d25ccdcc172ce13e418ed2531d6c85f646fde4f8",
   "asset": "Unstall.zip",
-  "downloadURL": "https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.18/Unstall.zip",
+  "downloadURL": "https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.19/Unstall.zip",
   "architecture": [
     "arm64"
   ],
   "minimumSystemVersion": "14.0",
   "installer": {
     "asset": "Unstall.dmg",
-    "downloadURL": "https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.18/Unstall.dmg",
-    "sha256": "6146bf6811168a31d19c5c9df80a3e790eb1c4c1c6ed0bc2d721cef0fd9bf066"
+    "downloadURL": "https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.19/Unstall.dmg",
+    "sha256": "34a371a1256dda3e5f952ed5a727c26e2bd8da893f52805a1465f9a5790564b1"
   }
 }
