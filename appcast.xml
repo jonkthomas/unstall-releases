@@ -3,6 +3,23 @@
     <channel>
         <title>Unstall</title>
         <item>
+            <title>0.10.19</title>
+            <pubDate>Mon, 21 Dec 2026 22:30:38 -0500</pubDate>
+            <link>https://jonkthomas.github.io/unstall-releases/</link>
+            <sparkle:version>20261222032607</sparkle:version>
+            <sparkle:shortVersionString>0.10.19</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[# Unstall 0.10.19
+
+- Jump opens the exact session in the Herdr app. If it can't confirm the session, Unstall tells you which one to look for.
+- Questions passed up from a worker now show where to answer them, with one button to open the session.
+- Session rows show their tab name, so sessions in the same project are easy to tell apart.
+]]></description>
+            <enclosure url="https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.19/Unstall.zip" length="19668782" type="application/octet-stream" sparkle:edSignature="bvLC4wQOR5HD1GTz3cscRfKMxRXr4HJy2ltP3e54OE2TG4iWzg0N2S94T+8uZqAtFG+pTxfvdEsYYX04jX4kDg=="/>
+        </item>
+    
+<item>
             <title>0.10.18</title>
             <pubDate>Fri, 18 Dec 2026 09:23:28 -0500</pubDate>
             <link>https://jonkthomas.github.io/unstall-releases/</link>
@@ -16,7 +33,6 @@
 ]]></description>
             <enclosure url="https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.18/Unstall.zip" length="19640295" type="application/octet-stream" sparkle:edSignature="tS6Iw25oATC0mxbu1yhtW+quFYGFeDLipPSm451+mHYibMvuJwBH39jQOLrxIx9B48nSzPGzKQCeMAi62kH9Dg=="/>
         </item>
-    
 <item>
             <title>0.10.17</title>
             <pubDate>Mon, 23 Nov 2026 08:41:06 -0500</pubDate>
