@@ -3,6 +3,26 @@
     <channel>
         <title>Unstall</title>
         <item>
+            <title>0.10.21</title>
+            <pubDate>Sat, 26 Dec 2026 22:17:53 -0500</pubDate>
+            <link>https://jonkthomas.github.io/unstall-releases/</link>
+            <sparkle:version>20261227031331</sparkle:version>
+            <sparkle:shortVersionString>0.10.21</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="plain-text"><![CDATA[# Unstall 0.10.21
+
+- Review Claude Code commands and file changes in the notch. Open Watch to follow the conversation, see Claude's subagents and check what is still open when a turn ends.
+- Answer supported Claude Code and Codex prompts from agents running in other Herdr panes.
+- Review pi commands page by page before deciding. The Mac shows the full command for exact-command approvals and asks you to type a confirmation.
+- Answer pi lists and text prompts from the notch. When a worker passes a question up, use Open in Pi to jump to its pane. Once Pi shows the picker, you can answer it from the notch. Preview choices, select multiple options and add a note when the question offers them.
+- Answers stay tied to the prompt you saw, even if a new one takes its place.
+- Scripts can send a notice or ask a question in Unstall.
+]]></description>
+            <enclosure url="https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.21/Unstall.zip" length="20837961" type="application/octet-stream" sparkle:edSignature="VmibDGCccbz3Rozy//gvxaM1EifJdvmc79hbdYMSWBbIg39oCis9E1FPiOgdsRpGRrhRNeaFnPASZC+VDtWeDg=="/>
+        </item>
+    
+<item>
             <title>0.10.19</title>
             <pubDate>Mon, 21 Dec 2026 22:30:38 -0500</pubDate>
             <link>https://jonkthomas.github.io/unstall-releases/</link>
@@ -18,7 +38,6 @@
 ]]></description>
             <enclosure url="https://github.com/jonkthomas/unstall-releases/releases/download/v0.10.19/Unstall.zip" length="19668782" type="application/octet-stream" sparkle:edSignature="bvLC4wQOR5HD1GTz3cscRfKMxRXr4HJy2ltP3e54OE2TG4iWzg0N2S94T+8uZqAtFG+pTxfvdEsYYX04jX4kDg=="/>
         </item>
-    
 <item>
             <title>0.10.18</title>
             <pubDate>Fri, 18 Dec 2026 09:23:28 -0500</pubDate>
